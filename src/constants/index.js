@@ -1,4 +1,6 @@
-import { meta, shopify, starbucks, tesla } from "../assets/images";
+
+import { meta } from "../assets/images";
+
 import {
     car,
     contact,
@@ -11,200 +13,165 @@ import {
     javascript,
     linkedin,
     mongodb,
-    motion,
-    mui,
     nextjs,
     nodejs,
     pricewise,
     react,
-    redux,
-    sass,
-    snapgram,
-    summiz,
     tailwindcss,
     threads,
-    typescript
+    summiz,
 } from "../assets/icons";
 
+// Skills
 export const skills = [
-    {
-        imageUrl: css,
-        name: "CSS",
-        type: "Frontend",
-    },
-    {
-        imageUrl: git,
-        name: "Git",
-        type: "Version Control",
-    },
-    {
-        imageUrl: github,
-        name: "GitHub",
-        type: "Version Control",
-    },
-    {
-        imageUrl: html,
-        name: "HTML",
-        type: "Frontend",
-    },
-    {
-        imageUrl: javascript,
-        name: "JavaScript",
-        type: "Frontend",
-    },
-    {
-        imageUrl: nextjs,
-        name: "Next.js",
-        type: "Frontend",
-    },
-    {
-        imageUrl: nodejs,
-        name: "Node.js",
-        type: "Backend",
-    },
-    {
-        imageUrl: react,
-        name: "React",
-        type: "Frontend",
-    },
-    {
-        imageUrl: tailwindcss,
-        name: "Tailwind CSS",
-        type: "Frontend",
-    },
+    { imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg", name: "Python", type: "Programming" },
+    { imageUrl: javascript, name: "JavaScript", type: "Programming" },
+    { imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg", name: "C", type: "Programming" },
+    { imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg", name: "Java", type: "Programming" },
+    { imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg", name: "Go (Golang)", type: "Programming" },
+
+    { imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg", name: "Pandas", type: "AI & ML" },
+    { imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg", name: "Scikit-Learn", type: "AI & ML" },
+    { imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg", name: "OpenCV", type: "AI & ML" },
+    { imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg", name: "NumPy", type: "AI & ML" },
+    { imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg", name: "Matplotlib", type: "AI & ML" },
+    { imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg", name: "TensorFlow", type: "AI & ML" },
+
+    { imageUrl: html, name: "HTML", type: "Frontend" },
+    { imageUrl: css, name: "CSS", type: "Frontend" },
+    { imageUrl: react, name: "React.js", type: "Frontend" },
+    { imageUrl: nextjs, name: "Next.js", type: "Frontend" },
+    { imageUrl: tailwindcss, name: "Tailwind CSS", type: "Frontend" },
+
+    { imageUrl: nodejs, name: "Node.js", type: "Backend" },
+    { imageUrl: express, name: "Express.js", type: "Backend" },
+    { imageUrl: mongodb, name: "MongoDB", type: "Database" },
+    { imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg", name: "MySQL", type: "Database" },
+
+    { imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg", name: "Android Studio", type: "Mobile Development" },
+    { imageUrl: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg", name: "Retrofit / REST API", type: "Mobile Development" },
+
+    { imageUrl: "https://cdn.simpleicons.org/amazonaws/232F3E", name: "AWS", type: "Cloud & Tools" },
+    { imageUrl: git, name: "Git", type: "Cloud & Tools" },
+    { imageUrl: github, name: "GitHub", type: "Cloud & Tools" },
 ];
 
+// Experience
 export const experiences = [
     {
+        title: "AI/ML Intern",
+        company_name: "IIT (BHU), Varanasi",
+        icon: meta,
+        iconBg: "#a2d2ff",
+        points: [],
+    },
+    {
+        title: "Trainee",
+        company_name: "Astrea IT Service Pvt. Ltd.",
+        icon: meta,
+        iconBg: "#a2d2ff",
+        points: [],
+    },
+    {
         title: "Intern",
-        company_name: "Teachnook",
+        company_name: "CollCom (collcom.org)",
         icon: meta,
         iconBg: "#a2d2ff",
-        points: [
-            "Studying and learning Data Analytics and doing some projects on them and maintaining their system.",,
-        ],
+        points: [],
     },
-    {
-        title: "GBU",
-        company_name: "Robo Path Follower",
-        icon: meta,
-        iconBg: "#a2d2ff",
-        points: [
-            "Awarded by the IEEE Student Branch & Institution’s Innovation Council at Gautam Buddha University for participating in the 'Robo Path Follower' robotics competition held on Engineer’s Day, 15th September 2024. Recognized for technical engagement and innovation under the Department of Electrical Engineering, SoE",,
-      ],
-     },
-     {
-        title: "AWS",
-        company_name: "Generative AI with AWS",
-        icon: meta,
-        iconBg: "#a2d2ff",
-        points: [
-            "Explored and implemented GenAI solutions using AWS services such as Amazon Bedrock, SageMaker, and Lambda. Built and deployed intelligent models for text, image, and chatbot generation. Focused on scalable architecture, ethical AI deployment, and real-time API integration for production-ready GenAI applications.",,
-      ],
-     },
-     {
-        title: "Golgotias University",
-        company_name: "SynapHack",
-        icon: meta,
-        iconBg: "#a2d2ff",
-        points: [
-            " A National-level hackathon organized by Galgotias University, Greater Noida. Gained hands-on experience in collaborative problem-solving, rapid prototyping, and tech-driven innovation under real-world constraints.",,
-      ],
-     },
-     {
-        title: "Internshala",
-        company_name: "Student Partner Team",
-        icon: meta,
-        iconBg: "#a2d2ff",
-        points: [
-            "Participated in the ISP 47 First Trainings Contest Webinar organized by the Internshala Student Partner Team. The session provided valuable insights into digital skill-building, professional development, and leveraging Internshala for career growth.",,
-      ],
-     },
-     {
-        title: "Sharda University",
-        company_name: "Technovation Hackathon",
-        icon: meta,
-        iconBg: "#a2d2ff",
-        points: [
-            "Participated in the 6th Technovation Hackathon on the theme Data-Driven Urban Planning and Analytics (DUPA), held from 21st–26th January 2025, organized by Sharda School of Engineering and Technology, Sharda University in collaboration with IEEE, Invincible, and other partners.",,
-      ],
-     },
-     {
-        title: "Unstop",
-        company_name: "Weekly Coding Challenge",
-        icon: meta,
-        iconBg: "#a2d2ff",
-        points: [
-            "Demonstrated coding consistency and problem-solving skills in a national-level programming contest.",,
-      ],
-     },
 ];
 
+// Achievements
+export const achievements = [
+    "5 Hackathon Wins",
+    "7 Finalist Positions",
+    "15+ Hackathon Participations",
+    "Internshala Campus Ambassador",
+];
+
+// Certifications
+export const certifications = [
+    { name: "AWS for Beginners", provider: "Great Learning" },
+    { name: "Generative AI with AWS", provider: "AWS" },
+    { name: "Data Analytics", provider: "TEACHNOOK" },
+    { name: "Microsoft Azure", provider: "Microsoft" },
+    { name: "Smart India Hackathon", provider: "" },
+    { name: "Tata Crucible", provider: "" },
+    { name: "Algo University", provider: "" },
+];
+
+// Social Links
 export const socialLinks = [
-    {
-        name: 'Contact',
-        iconUrl: contact,
-        link: '/contact',
-    },
-    {
-        name: 'GitHub',
-        iconUrl: github,
-        link: 'https://github.com/TonyBhardwaj24',
-    },
-    {
-        name: 'LinkedIn',
-        iconUrl: linkedin,
-        link: 'https://www.linkedin.com/in/tonybhardwaj24/',
-    }
+    { name: "Contact", iconUrl: contact, link: "/contact" },
+    { name: "GitHub", iconUrl: github, link: "https://github.com/TonyBhardwaj24" },
+    { name: "LinkedIn", iconUrl: linkedin, link: "https://www.linkedin.com/in/tonybhardwaj24/" },
 ];
 
+// Projects
 export const projects = [
     {
         iconUrl: pricewise,
-        theme: 'btn-back-red',
-        name: 'Spam Email Detection',
-        description: 'Developed a machine learning model that detects spam emails with 99% accuracy, helping users filter out unwanted emails upto 99.7% accuracy.',
-        link: 'https://colab.research.google.com/drive/1eqSBTaM-JCS6_XQnyg3-LbM-MbbudRIm?usp=sharing',
+        theme: "btn-back-red",
+        name: "Spam Email Detection",
+        description: "Developed a machine learning model that detects spam emails with high accuracy.",
+        link: "https://colab.research.google.com/drive/1eqSBTaM-JCS6_XQnyg3-LbM-MbbudRIm?usp=sharing",
     },
     {
         iconUrl: threads,
-        theme: 'btn-back-green',
-        name: 'Mahine failure prediction',
-        description: 'Created a machine learning model that predicts machine failures in real-time, helping businesses reduce downtime and maintenance costs.',
-        link: 'https://colab.research.google.com/drive/1-LDRioEYREl6_6c97BqnNN06oCK5UHn-?usp=sharing'       
+        theme: "btn-back-green",
+        name: "Machine Failure Prediction",
+        description: "Created a machine learning model that predicts machine failures in real time.",
+        link: "https://colab.research.google.com/drive/1-LDRioEYREl6_6c97BqnNN06oCK5UHn-?usp=sharing",
     },
     {
         iconUrl: summiz,
-        theme: 'btn-back-yellow',
-        name: '3D Portfolio',
-        description: 'Developed a 3D portfolio website to showcase projects and skills in a visually engaging and interactive format.',
+        theme: "btn-back-yellow",
+        name: "3D Portfolio",
+        description: "Developed a 3D portfolio website to showcase projects and skills.",
     },
     {
         iconUrl: summiz,
-        theme: 'btn-back-red',
-        name: 'ResQNet',
-        description: 'ResQNet – Emergency Response Platform UI. Designed a crisis relief interface to connect victims, volunteers, and relief centers instantly during disasters. Prioritized urgency, accessibility, and clarity in UX.',
-        link: 'https://tonybhardwaj24.github.io/ResQNet/'
+        theme: "btn-back-red",
+        name: "ResQNet",
+        description: "Emergency Response Platform UI connecting victims, volunteers, and relief centers.",
+        link: "https://tonybhardwaj24.github.io/ResQNet/",
     },
     {
         iconUrl: summiz,
-        theme: 'btn-back-pink',
-        name: 'Ni-Swarth',
-        description: 'Designed and developed a responsive web interface to connect donors with verified NGOs, ensuring transparent, need-based aid distribution. Features include personalized sign-up, community growth insights, and impactful cause exploration with a focus on trust and transformation.',
-        link: 'https://tonybhardwaj24.github.io/Ni-Swarth/'
+        theme: "btn-back-pink",
+        name: "Ni-Swarth",
+        description: "Designed a responsive web interface connecting donors with verified NGOs.",
+        link: "https://tonybhardwaj24.github.io/Ni-Swarth/",
     },
     {
         iconUrl: summiz,
-        theme: 'btn-back-purple',
-        name: 'CollCom',
-        description: 'Designed and contributed to a community-facing awareness initiative under CollCom.org, focused on sustainable practices like composting. This project combined digital presentation with grassroots outreach to promote environmental responsibility and youth engagement.',
-        link: 'https://collcom.org/ '
+        theme: "btn-back-purple",
+        name: "CollCom",
+        description: "Contributed to a community-facing awareness initiative under CollCom.",
+        link: "https://collcom.org/",
     },
     {
         iconUrl: summiz,
-        theme: 'btn-back-blue',
-        name: 'BioPay Connect',
-        description: 'Designed a futuristic and secure web interface for BioPay Connect, a next-gen biometric payment platform. The project highlights user-friendly onboarding, modern UI/UX principles, and a secure gateway for seamless digital transactions through biometric authentication.',
-        link: 'https://bio-pay-connect.vercel.app/ '
+        theme: "btn-back-blue",
+        name: "BioPay Connect",
+        description: "Designed a secure web interface for a biometric payment platform.",
+        link: "https://bio-pay-connect.vercel.app/",
     },
+
+    {
+        iconUrl: summiz,
+        theme: "btn-back-pink",
+        name: "Stress-Free – Mental Wellness Platform",
+        description:
+            "Developed a web platform focused on mental health awareness and stress relief, providing resources and interactive features for users. Tech Stack: HTML, CSS, JavaScript.",
+        link: "https://tonybhardwaj24.github.io/Stress-free/",
+    },
+    {
+        iconUrl: summiz,
+        theme: "btn-back-blue",
+        name: "Smart College Attendance & Academic Management System",
+        description:
+            "Developed an Android-based application for managing college attendance and academic activities. Implemented face recognition and GPS-based geofencing for secure attendance tracking, with Spring Boot REST APIs for authentication and role-based access management. Tech Stack: Java, Android Studio, Spring Boot, MySQL, Retrofit, JWT, OpenCV.",
+    },
+
 ];

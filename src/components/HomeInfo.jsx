@@ -10,7 +10,7 @@ const HomeInfo = ({ currentStage }) => {
         <span className='font-semibold mx-2 text-white'>Tony</span>
         👋
         <br />
-       A 2nd year Student from GAUTAM BUDDHA UNIVERSITY.
+       Computer Science & Engineering Student.
       </h1>
     );
 

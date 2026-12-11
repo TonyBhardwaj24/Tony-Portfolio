@@ -9,7 +9,7 @@ const Footer = () => {
 
       <div className='footer-container'>
         <p>
-          © 2025 <strong>Tony Kumar Bhardwaj</strong>. All rights reserved.
+          © {new Date().getFullYear()} <strong>Tony Kumar Bhardwaj</strong>. All rights reserved.
         </p>
 
         <div className='flex gap-3 justify-center items-center'>
